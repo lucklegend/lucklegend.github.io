@@ -915,6 +915,21 @@ section {
   margin: 0;
 }
 
+.testimonials .testimonial-item .certificate-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #149ddd;
+}
+
+.testimonials .testimonial-item .certificate-link:hover,
+.testimonials .testimonial-item .certificate-link:focus-visible {
+  color: #37b3ed;
+  text-decoration: underline;
+}
+
 .testimonials .testimonial-item .quote-icon-left, .testimonials .testimonial-item .quote-icon-right {
   color: var(--quote);
   font-size: 26px;
